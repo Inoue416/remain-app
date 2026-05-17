@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=1280, initial-scale=1">
+    <title>Remain Store Screenshot</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        width: 1280px;
+        height: 800px;
+        margin: 0;
+        overflow: hidden;
+        background: #eef2f7;
+        color: #17191f;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      .stage {
+        display: grid;
+        grid-template-columns: 1fr 420px;
+        gap: 72px;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+        padding: 92px 120px;
+      }
+
+      h1 {
+        margin: 0;
+        color: #204f8f;
+        font-size: 88px;
+        line-height: 0.95;
+        letter-spacing: 0;
+      }
+
+      .copy {
+        display: grid;
+        gap: 28px;
+      }
+
+      .copy p {
+        max-width: 560px;
+        margin: 0;
+        color: #354052;
+        font-size: 32px;
+        line-height: 1.25;
+      }
+
+      .points {
+        display: grid;
+        gap: 16px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        color: #263142;
+        font-size: 24px;
+      }
+
+      .points li {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+      }
+
+      .points span {
+        display: inline-grid;
+        place-items: center;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: #204f8f;
+        color: #ffffff;
+        font-size: 18px;
+        font-weight: 800;
+      }
+
+      .popup {
+        display: grid;
+        gap: 16px;
+        width: 420px;
+        min-height: 560px;
+        border: 1px solid #d9dde5;
+        border-radius: 14px;
+        padding: 22px;
+        background: #ffffff;
+        box-shadow: 0 24px 80px rgba(27, 39, 58, 0.18);
+      }
+
+      .popup-header {
+        border-bottom: 1px solid #d9dde5;
+        padding-bottom: 14px;
+      }
+
+      .popup-title {
+        margin: 0;
+        font-size: 28px;
+        font-weight: 800;
+      }
+
+      .popup-summary {
+        margin: 4px 0 0;
+        color: #5b6472;
+        font-size: 16px;
+      }
+
+      .field {
+        display: grid;
+        gap: 6px;
+        color: #3b4452;
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      .input {
+        min-height: 42px;
+        border: 1px solid #c9ced8;
+        border-radius: 8px;
+        padding: 10px 12px;
+        color: #17191f;
+        font-size: 15px;
+      }
+
+      .button {
+        display: grid;
+        place-items: center;
+        min-height: 42px;
+        border-radius: 8px;
+        background: #204f8f;
+        color: #ffffff;
+        font-weight: 800;
+      }
+
+      .reminders {
+        display: grid;
+        gap: 10px;
+        margin: 4px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .reminder {
+        display: grid;
+        grid-template-columns: 1fr 74px;
+        gap: 12px;
+        border: 1px solid #d9dde5;
+        border-radius: 10px;
+        padding: 12px;
+      }
+
+      .reminder strong {
+        display: block;
+        margin-bottom: 2px;
+        font-size: 16px;
+      }
+
+      .reminder time,
+      .reminder p {
+        margin: 0;
+        color: #5b6472;
+        font-size: 13px;
+      }
+
+      .status {
+        align-self: center;
+        border-radius: 999px;
+        padding: 7px 10px;
+        background: #edf4ff;
+        color: #204f8f;
+        text-align: center;
+        font-size: 12px;
+        font-weight: 800;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="stage">
+      <div class="copy">
+        <h1>Remain</h1>
+        <p>Track the time left to important deadlines from the Chrome toolbar.</p>
+        <ul class="points">
+          <li><span>1</span> Create reminders with due dates</li>
+          <li><span>2</span> See remaining time at a glance</li>
+          <li><span>3</span> Get local notifications when due</li>
+        </ul>
+      </div>
+
+      <div class="popup" aria-label="Remain extension popup preview">
+        <div class="popup-header">
+          <p class="popup-title">Remain</p>
+          <p class="popup-summary">3 active reminders</p>
+        </div>
+        <div class="field">
+          <span>Reminder</span>
+          <div class="input">Submit release notes</div>
+        </div>
+        <div class="field">
+          <span>Due</span>
+          <div class="input">May 18, 2026, 9:00 AM</div>
+        </div>
+        <div class="button">Add reminder</div>
+        <ul class="reminders">
+          <li class="reminder">
+            <div>
+              <strong>Submit release notes</strong>
+              <time>May 18, 2026, 9:00 AM</time>
+              <p>1d 14h left</p>
+            </div>
+            <span class="status">Open</span>
+          </li>
+          <li class="reminder">
+            <div>
+              <strong>Team demo</strong>
+              <time>May 20, 2026, 2:30 PM</time>
+              <p>3d 20h left</p>
+            </div>
+            <span class="status">Open</span>
+          </li>
+          <li class="reminder">
+            <div>
+              <strong>Policy review</strong>
+              <time>May 22, 2026, 5:00 PM</time>
+              <p>6d 1h left</p>
+            </div>
+            <span class="status">Open</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </body>
+</html>
